@@ -1,4 +1,4 @@
-# 📊 Table-to-Text Generator
+# 📊 Table-to-Text Generation
 
 **Aplikasi Web untuk Menghasilkan Deskripsi Otomatis dari Tabel (CSV/XLSX)**  
 Dikembangkan sebagai artefak skripsi oleh **Elgresia Egita Br Perangin-angin** (222112010)  
@@ -16,7 +16,7 @@ Dengan memanfaatkan tiga model NLG, aplikasi ini mampu mengubah tabel menjadi pa
 
 ## 🔗 **Akses Aplikasi**
 
-🌐 **Website**: [https://ds.stis.ac.id/tabletotext-api/](https://ds.stis.ac.id/tabletotext)  
+🌐 **Website**: [https://ds.stis.ac.id/tabletotext](https://ds.stis.ac.id/tabletotext)  
 📄 **Dokumentasi API**: [https://ds.stis.ac.id/tabletotext-api/docs](https://ds.stis.ac.id/tabletotext-api/docs)
 
 ---
