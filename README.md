@@ -49,7 +49,7 @@ Berikut adalah struktur folder project beserta penjelasannya:
 │   └── main.py                               # File utama FastAPI
 ├── pembangunan_dataset/                      # Pembangunan dataset
 │   ├── automatic_evaluation_parafrasa.csv    # Hasil evaluasi otomatis kualitas parafrase
-│   ├── Generate_Deskripsi_Template_Based.ipynb  # Pembuatan deskripsi berbasis template
+│   ├── Generate_Deskripsi_Template_Based.ipynb      # Pembuatan deskripsi berbasis template
 │   ├── human_evaluation_dataset.xlsx         # Sampel dataset hasil augmentasi dan hasil evaluasinya oleh evaluator
 │   ├── Paraphrase_Deskripsi_[FIX].ipynb      # augmentasi data dengan paraphrasing model GPT 4o mini
 │   ├── preprocess_dataset.ipynb              # Pembersihan dan strukturisasi data
@@ -63,7 +63,7 @@ Berikut adalah struktur folder project beserta penjelasannya:
 │   ├── FINE TUNING/                          # Proses fine-tuning model idT5
 │   │   ├── generation_text/                  # Hasil teks dari inferensi model idT5 yang di fine-tuning
 │   │   ├── modelBPS/                         # Model hasil fine-tuning disimpan di sini
-│   │   ├── [fix]_paired_dataset_test_scenario.jsonl     # Dataset untuk scenario testing
+│   │   ├── [fix]_paired_dataset_test_scenario.jsonl  # Dataset untuk scenario testing
 │   │   ├── [fix]_test_dataset_BPS.jsonl      # Dataset uji BPS
 │   │   ├── [fix]_test_dataset_statista.jsonl # Dataset uji Statista
 │   │   ├── [fix]_test_merged.jsonl           # Dataset uji gabungan (BPS + Statista)
@@ -92,4 +92,5 @@ Berikut adalah struktur folder project beserta penjelasannya:
 ├── README.md                                 # Dokumentasi project
 ├── script.js                                 # Logika interaksi frontend
 └── styles.css                                # Styling tampilan web (desain responsif)
+
 ---
