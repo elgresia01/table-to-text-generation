@@ -1,0 +1,1 @@
+Statistik menunjukkan jumlah kerentanan baru di ponsel antara tahun 2010 dan 2016. Jumlahnya mencapai 606 kerentanan baru di ponsel pada tahun 2016, naik dari 552 kerentanan di ponsel pada tahun sebelumnya.

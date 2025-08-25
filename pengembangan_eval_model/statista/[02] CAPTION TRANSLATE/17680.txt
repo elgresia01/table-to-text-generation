@@ -1,0 +1,1 @@
+Statistik ini menunjukkan kompleksitas studi klinis yang membandingkan desain dan prosedur untuk periode 2001 - 2005 dan 2011 - 2015. Antara 2001 - 2005, ada rata-rata 31 kriteria kelayakan sedangkan antara 2011 - 2015 jumlahnya adalah 50. Ini merupakan peningkatan kompleksitas sebesar 61 persen.

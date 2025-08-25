@@ -1,0 +1,1 @@
+Statistik ini menunjukkan kota-kota di Amerika Serikat dengan jumlah unit Airbnb aktif tertinggi sebagai pangsa pasokan kamar hotel pada tahun 2015. New York memiliki unit Airbnb paling aktif pada tahun 2015 dengan pangsa pasokan hotel 19,5 persen.

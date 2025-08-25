@@ -1,0 +1,1 @@
+Statistik ini menampilkan nilai deposito permintaan di saham uang (M1) di Amerika Serikat dari tahun 2000 hingga 2018. Nilai komponen mata uang M1 mencapai sekitar 1,52 triliun dolar AS pada tahun 2018.

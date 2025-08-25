@@ -1,0 +1,1 @@
+Di tahun 2020, jumlah kelurahan yang terdapat apotek di Kecamatan Kedungkandang adalah 9, di Kecamatan Sukun ada 10, di Kecamatan Klojen 11, di Kecamatan Blimbing 10, dan di Kecamatan Lowokwaru 11. Jadi, total kelurahan yang memiliki apotek di Kota Malang adalah 51.

@@ -1,0 +1,1 @@
+Statistik ini menunjukkan jumlah jus buah yang dikonsumsi per hari di Inggris antara 2008 dan 2012, berdasarkan usia. Dalam periode empat tahun ini, individu berusia antara 11 dan 18 tahun mengkonsumsi 83 gram jus buah per hari.

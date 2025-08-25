@@ -1,0 +1,1 @@
+Statistik ini menunjukkan gaji tahunan rata-rata CEO di perusahaan internet di Jerman pada tahun 2016, dipotong berdasarkan jumlah karyawan. Pada periode pertimbangan, seorang CEO dengan hingga 50 karyawan memiliki gaji rata-rata 170.014 euro per tahun.

@@ -1,0 +1,1 @@
+Statistik ini menggambarkan jumlah rumah sakit di Wisconsin pada tahun 2018, berdasarkan jenis kepemilikan. Selama tahun ini, ada total 133 rumah sakit di Wisconsin. Biaya menginap di rumah sakit di AS adalah salah satu yang tertinggi di dunia.

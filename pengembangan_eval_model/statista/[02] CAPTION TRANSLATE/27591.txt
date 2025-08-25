@@ -1,0 +1,1 @@
+Statistik ini menunjukkan suhu rata-rata tahunan di Belgia dari tahun 2006 hingga 2016 dalam derajat Celsius. Suhu rata-rata tertinggi, 11,9 derajat Celsius, diukur pada tahun 2014, dan suhu rata-rata terendah, 9,7 derajat Celsius, diukur pada tahun 2010.

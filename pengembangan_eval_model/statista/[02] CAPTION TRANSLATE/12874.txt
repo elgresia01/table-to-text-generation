@@ -1,0 +1,1 @@
+Statistik menunjukkan biaya rata-rata per bir di restoran AS dengan berapa banyaknya biaya restoran dan harga yang dijual kepada pelanggan pada tahun 2013. Restoran di AS membayar rata-rata 0,6 dolar AS per bir, harga rata-rata bir yang dijual kepada pelanggan restoran adalah empat dolar AS pada tahun 2013.

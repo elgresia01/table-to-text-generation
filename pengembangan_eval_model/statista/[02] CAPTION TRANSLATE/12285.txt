@@ -1,0 +1,1 @@
+Statistik ini menampilkan jenis penyelidikan yang paling umum dilakukan setelah insiden intrusi cyber di Amerika Serikat pada tahun 2018. Selama periode yang diukur, alat yang paling sering digunakan adalah review log dengan tingkat penggunaan 50 persen. Analisis malware digunakan dalam 15 persen penyelidikan.

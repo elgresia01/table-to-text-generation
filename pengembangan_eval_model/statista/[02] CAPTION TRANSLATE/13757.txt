@@ -1,0 +1,1 @@
+Statistik menunjukkan jumlah alamat IPv4 di negara-negara terpilih selama kuartal pertama 2017. Selama periode waktu itu, Korea Selatan memiliki sekitar 26,23 juta alamat IPv4 unik. Secara global, ada sekitar 814 juta alamat IPv4 unik.

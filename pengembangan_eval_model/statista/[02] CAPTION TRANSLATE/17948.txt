@@ -1,0 +1,1 @@
+Statistik ini menunjukkan jumlah kamar tidur di hotel dan akomodasi serupa di Swiss dari tahun 2007 hingga 2018. Pada tahun 2018 ada hampir 141 ribu kamar tidur di hotel dan akomodasi serupa di Swiss.

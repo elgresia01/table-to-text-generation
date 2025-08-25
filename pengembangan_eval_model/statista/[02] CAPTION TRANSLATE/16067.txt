@@ -1,0 +1,1 @@
+Menurut AV-Test, trojan adalah jenis malware yang paling umum di sistem Windows, macOS dan Android pada tahun 2019. Dengan lebih dari 58 persen insiden malware pada tahun 2019, trojan berada jauh di depan virus dan skrip peringkat kedua dan ketiga.

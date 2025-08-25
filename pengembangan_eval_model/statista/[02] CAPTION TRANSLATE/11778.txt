@@ -1,0 +1,1 @@
+Statistik ini menunjukkan jumlah restoran KFC di Polandia dari tahun 2006 hingga 2019. Selama periode ini jumlah restoran meningkat secara stabil, mencapai 282 restoran pada tahun 2019, 203 lebih dari total pada tahun 2006.

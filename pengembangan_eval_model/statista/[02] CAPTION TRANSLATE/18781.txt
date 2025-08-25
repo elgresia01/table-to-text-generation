@@ -1,0 +1,1 @@
+Statistik menunjukkan rata-rata tarif harian untuk hotel di Kanada dari 1995 hingga 2016. Pada tahun 2014, rata-rata tarif harian untuk sebuah kamar hotel di Kanada adalah 137 dolar Kanada. Rata-rata tarif harian dihitung dengan membagi total pendapatan kamar dengan jumlah kamar yang dihuni.

@@ -1,0 +1,1 @@
+Statistik menunjukkan peringkat negara bagian AS dengan kecepatan koneksi puncak rata-rata tertinggi. Selama kuartal pertama 2017, Maryland berada di peringkat keempat dengan kecepatan koneksi IPv4 puncak rata-rata 106,1 Mbps.

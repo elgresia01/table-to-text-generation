@@ -1,0 +1,1 @@
+Statistik ini memberikan informasi tentang pangsa biaya kejahatan siber perusahaan AS yang ditanggung melalui malware pada tahun 2015, disortir berdasarkan ukuran perusahaan. Selama survei, ditemukan bahwa malware menyumbang 9 persen dari biaya kejahatan siber yang ditanggung oleh perusahaan di bawah jumlah rata-rata 13.251 kursi perusahaan.

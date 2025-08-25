@@ -1,0 +1,1 @@
+Statistik ini menunjukkan jumlah median yang dikenakan oleh perusahaan pengembangan mobile di Amerika Selatan untuk mengembangkan aplikasi untuk berbagai platform dan lingkungan utama, mulai tahun 2017. Pada saat itu, biaya median untuk pengembangan aplikasi mobile untuk iOS adalah 50 dolar AS per jam.

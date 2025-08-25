@@ -1,0 +1,1 @@
+jQuery adalah kerangka web yang paling banyak digunakan di antara pengembang perangkat lunak di seluruh dunia, pada awal 2020. Menurut survei, 43.3 persen responden melaporkan menggunakan jQuery, sementara 35.9 persen menggunakan React.js. jQuery telah kehilangan tanah kepada React.js dan Angular selama bertahun-tahun.

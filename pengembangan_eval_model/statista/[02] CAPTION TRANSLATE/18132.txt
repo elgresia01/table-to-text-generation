@@ -1,0 +1,1 @@
+Statistik ini menunjukkan kecepatan pesanan dari pengecer online Inggris yang tiba pada tahun 2013. Dari pengecer, 26,4% pesanan pengiriman standar tiba dua hari kerja setelah penempatan pesanan.

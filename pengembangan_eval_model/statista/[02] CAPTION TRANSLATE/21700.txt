@@ -1,0 +1,1 @@
+Statistik ini menunjukkan berapa persen pelanggan yang membeli mobil bekas puas dengan pembelian mereka; data diambil dari survei yang dilakukan di Inggris pada Juni 2014. Sebagian besar responden sangat puas dan total 95 persen responden sangat atau cukup puas.

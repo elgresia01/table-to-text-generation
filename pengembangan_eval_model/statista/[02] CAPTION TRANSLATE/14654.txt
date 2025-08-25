@@ -1,0 +1,1 @@
+Menurut AV-Test, trojan terbukti menjadi sarana yang paling disukai bagi penjahat siber untuk menyusup ke sistem Android. Pada tahun 2019, trojan menyumbang 93,93 persen dari semua serangan malware pada sistem Android. Ransomware menduduki peringkat kedua, dengan 2,47 persen sampel malware Android yang melibatkan varian ini.

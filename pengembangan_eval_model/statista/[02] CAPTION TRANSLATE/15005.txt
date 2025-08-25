@@ -1,0 +1,1 @@
+Statistik ini menunjukkan pangsa negara yang meng-host trojan dan downloader berbasis phishing yang paling banyak, berdasarkan alamat IP. Pada Maret 2016, Amerika Serikat meng-host 62,36 persen dari dilaporkan trojan dan downloader berbasis phishing.

@@ -1,0 +1,1 @@
+Statistik menunjukkan distribusi dana yang dibayarkan per proyek crowdfunding berdasarkan sumbangan dan penghargaan pada tahun 2012. Pada tahun itu, 35 persen dari proyek berdasarkan sumbangan dan penghargaan mengumpulkan kurang dari 2.500 dolar AS.

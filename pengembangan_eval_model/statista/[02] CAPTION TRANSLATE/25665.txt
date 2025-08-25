@@ -1,0 +1,1 @@
+Pasar data sebagai layanan (Daas) global diperkirakan akan tumbuh secara stabil dalam beberapa tahun mendatang, mencapai pendapatan sebesar 10,7 miliar dolar AS pada tahun 2023. DaaS menggunakan teknologi komputasi awan untuk memberikan layanan terkait data seperti penyimpanan, integrasi, pemrosesan, dll.

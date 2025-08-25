@@ -1,0 +1,1 @@
+Statistik menunjukkan persentase rumah tangga di Inggris yang memiliki mesin cuci berdasarkan komposisi rumah tangga mereka. Survei dilakukan pada tahun 2018. Pada tahun ini, 94 persen rumah tangga yang terdiri dari ' satu orang dewasa, tidak pensiunan ' memiliki mesin cuci. Dalam kategori ' Dua orang dewasa, empat atau lebih anak ' 100 persen responden memiliki mesin cuci.

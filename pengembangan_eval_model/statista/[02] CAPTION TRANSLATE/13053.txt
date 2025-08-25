@@ -1,0 +1,1 @@
+Statistik ini menunjukkan peningkatan lalu lintas internet terenkripsi global dari Januari hingga September 2015, disortir menurut kategori. Selama periode ini, lalu lintas penyimpanan dan cadangan HTTPS online meningkat sebesar 50 persen. Pada Oktober 2015, 33,56 persen dari total permintaan pada Oktober menggunakan protokol HTTPS.

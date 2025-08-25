@@ -1,0 +1,1 @@
+Statistik menunjukkan frekuensi penggunaan transportasi umum di Brasil pada tahun 2018, disortir berdasarkan jumlah hari per minggu. Dalam sebuah survei, 30 persen responden menegaskan mereka menggunakan transportasi umum selama lima hari seminggu, sementara 24 persen menggunakannya enam hari seminggu.

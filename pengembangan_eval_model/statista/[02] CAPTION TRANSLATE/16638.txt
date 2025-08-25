@@ -1,0 +1,1 @@
+Statistik menunjukkan jumlah kecelakaan mobil yang mematikan pada siang hari pada tahun 2018. Pada tahun itu, sekitar 5.760 kecelakaan terjadi dari jam 6 malam sampai jam 9 malam di Amerika Serikat.

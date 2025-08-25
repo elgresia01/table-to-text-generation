@@ -1,0 +1,1 @@
+Statistik menunjukkan pangsa pasar software penolakan layanan (DDoS) dan perlindungan bot yang didistribusikan pada Juni 2020, oleh vendor. Pada saat itu, Cloudflare Security memiliki pangsa pasar terbesar di seluruh dunia, yang mencapai 73,2 persen.

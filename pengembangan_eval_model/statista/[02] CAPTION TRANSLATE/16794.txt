@@ -1,0 +1,1 @@
+Statistik ini menunjukkan distribusi jumlah karyawan Banco Santander yang terdaftar berdasarkan lokasi kerja utama mereka pada tahun 2014. Kelompok karyawan Santander terbesar, sekitar 85 ribu orang, bekerja di negara-negara Amerika Latin. Hampir 59 ribu orang bekerja di kantor Banco Santander yang terletak di benua Eropa.

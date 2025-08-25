@@ -1,0 +1,1 @@
+Statistik ini menunjukkan ancaman keamanan endpoint terbesar organisasi menurut survei profesional keamanan TI di Amerika Serikat pada tahun 2016. Selama periode survei, praktik perangkat BYOD merupakan salah satu ancaman terbesar terhadap keamanan endpoint menurut 56 persen responden.

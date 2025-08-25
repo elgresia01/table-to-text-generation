@@ -1,0 +1,1 @@
+Statistik ini menampilkan distribusi pemenang `` Best Director ' di Academy Awards dari tahun 1927 hingga 2015, berdasarkan jenis kelamin. Ternyata hanya satu persen dari semua pemenang `` Best Director ' adalah perempuan, dan satu persen ini diwakili oleh Kathryn Bigelow, yang memenangkan penghargaan pada tahun 2010 untuk filmnya `` The Hurt Locker '.

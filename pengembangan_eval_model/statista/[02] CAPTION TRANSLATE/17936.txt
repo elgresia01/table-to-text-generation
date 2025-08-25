@@ -1,0 +1,1 @@
+Statistik ini menunjukkan jumlah mobil yang dijual oleh Mercedes di Austria antara 2010 dan 2019. Penjualan mobil Mercedes di Austria meningkat dari 12.539 unit yang dijual pada 2010 menjadi puncak 17.917 unit yang dijual pada 2017. Jumlah penjualan kemudian menurun pada tahun-tahun berikutnya, mencapai 16.384 unit pada 2018 dan 15.269 unit pada 2019.

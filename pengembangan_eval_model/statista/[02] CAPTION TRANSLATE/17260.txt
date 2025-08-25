@@ -1,0 +1,1 @@
+Statistik ini menampilkan proyek R & D farmasi teratas berdasarkan nilai bersih saat ini, pada November 2019. Menurut sumber, proyek R & D teratas adalah obat diabetes Eli Lilly Tirzepatide dengan nilai bersih saat ini 11,7 miliar dolar AS pada saat itu. Obat yang menargetkan kanker dan kondisi autoimun paling banyak hadir di antara proyek teratas.

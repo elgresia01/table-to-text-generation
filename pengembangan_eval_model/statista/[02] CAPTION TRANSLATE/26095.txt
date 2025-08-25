@@ -1,0 +1,1 @@
+Statistik ini menunjukkan jumlah mobil Honda Civic yang terdaftar di Inggris antara tahun 2000 dan kuartal terakhir 2018. Angka-angka ini mewakili total kumulatif berjalan. Jumlah mobil terdaftar meningkat dari 279,6 ribu pada tahun 2000 menjadi puncak 447,9 ribu pada akhir tahun 2009, sebelum turun lagi dan mencapai 368,777 pada akhir tahun 2018.

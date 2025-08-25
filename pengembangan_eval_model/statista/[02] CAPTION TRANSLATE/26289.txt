@@ -1,0 +1,1 @@
+Statistik menunjukkan persentase perangkat Microsoft Windows yang menggunakan perangkat lunak antivirus dengan perlindungan waktu nyata (RTP) diaktifkan, pada Mei 2015. Pada Mei 2015, diperkirakan 39 persen perangkat Windows dengan perangkat lunak antivirus diinstal di seluruh dunia ditemukan tidak memiliki perlindungan waktu nyata.

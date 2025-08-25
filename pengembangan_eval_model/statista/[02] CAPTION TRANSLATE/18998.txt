@@ -1,0 +1,1 @@
+Statistik menunjukkan peringkat maraton di Amerika Serikat berdasarkan jumlah total finisher pada tahun 2016. Maraton di Chicago memiliki total 40.523 finisher.

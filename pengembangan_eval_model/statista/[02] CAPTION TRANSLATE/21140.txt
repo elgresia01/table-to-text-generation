@@ -1,0 +1,1 @@
+Statistik menunjukkan platform yang paling dicari di antara pengembang di seluruh dunia, pada awal 2020. Menurut survei, Docker adalah platform yang paling dicari di antara semua platform dengan 24,5 persen responden menyatakan minat untuk mengembangkan dengan teknologi.

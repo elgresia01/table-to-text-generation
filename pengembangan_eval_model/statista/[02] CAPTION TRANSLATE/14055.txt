@@ -1,0 +1,1 @@
+Statistik menunjukkan pengetahuan database yang paling dicari di antara pengembang di seluruh dunia pada awal 2020. Menurut survei, 19,4 persen responden mengidentifikasi MongoDB sebagai salah satu keterampilan database yang paling dicari.

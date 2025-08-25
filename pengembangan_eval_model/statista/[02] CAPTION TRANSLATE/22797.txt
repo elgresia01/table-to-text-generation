@@ -1,0 +1,1 @@
+Statistik ini menampilkan data tentang seberapa banyak ulasan kritikus film mempengaruhi keputusan konsumen untuk menonton film. Selama survei, 15 persen responden menyatakan bahwa ulasan kritikus film memiliki pengaruh kuat pada keputusan mereka untuk menonton film.

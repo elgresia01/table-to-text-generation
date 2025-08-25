@@ -1,0 +1,1 @@
+Statistik ini menggambarkan peringkat 10 rumah sakit Amerika Serikat untuk keuntungan atas berdasarkan jumlah tempat tidur pada Juli 2015. Pada titik ini, Rumah Sakit Metodis di San Antonio, Texas, berada di peringkat pertama di antara rumah sakit tersebut di Amerika Serikat, dengan total 1.561 tempat tidur.

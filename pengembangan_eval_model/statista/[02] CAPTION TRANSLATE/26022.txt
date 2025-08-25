@@ -1,0 +1,1 @@
+Statistik ini menampilkan ekstensi file malware yang paling sering dideteksi di seluruh dunia antara Januari hingga September 2017. Menurut temuan, ekstensi file malware yang paling sering dideteksi selama periode waktu tercatat adalah file terkait Office, yang menyumbang 38 persen dari deteksi.

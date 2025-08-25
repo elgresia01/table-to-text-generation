@@ -1,0 +1,1 @@
+Trojan ditemukan sebagai alat yang paling banyak dipilih bagi penjahat siber untuk menyusup ke sistem Windows pada tahun 2019, menurut AV-Test. Pada periode yang diukur, trojan menyumbang 64,31 persen dari semua serangan malware pada sistem Windows, diikuti oleh virus pada 15,52 persen.

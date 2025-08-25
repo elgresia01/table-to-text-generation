@@ -1,0 +1,1 @@
+Statistik ini menunjukkan jumlah total dokter di Kanada pada Januari 2018, menurut negara lulusan MD. Data ini didasarkan pada masterfile Asosiasi Kedokteran Kanada. Ada 62.765 dokter yang lulus di Kanada sendiri dan 801 dokter yang lulus di Amerika Serikat.

@@ -1,0 +1,1 @@
+Statistik ini menggambarkan penyebab kualitas data yang buruk bagi perusahaan di Amerika Utara, menurut survei eksekutif TI Amerika Utara yang dilakukan oleh 451 Research pada tahun 2015. Pada tahun 2015, 47 persen responden menunjukkan bahwa kualitas data yang buruk di perusahaan mereka disebabkan oleh migrasi data atau proyek konversi.

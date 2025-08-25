@@ -1,0 +1,1 @@
+Statistik ini menunjukkan kota-kota di Amerika Serikat dengan kecepatan rata-rata angin tertinggi. di San Francisco rata-rata kecepatan angin pada tahun 2011 adalah 10,6 mil per jam. di Chicago, Illinois rata-rata kecepatan angin adalah 10,3 mil per jam.

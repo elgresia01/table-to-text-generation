@@ -1,0 +1,1 @@
+Statistik ini menunjukkan persentase dari 500 perusahaan Fortune dengan blog perusahaan pada tahun 2016, disortir berdasarkan peringkat. Selama periode survei, ditemukan bahwa 50 persen dari 200 perusahaan teratas memiliki blog perusahaan publik.

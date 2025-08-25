@@ -1,0 +1,1 @@
+Statistik ini membandingkan jarak rata-rata yang diperpanjang per orang setiap tahun untuk tujuan belanja di Inggris pada tahun 2018, berdasarkan mode transportasi. Mengemudi mobil adalah mode transportasi paling populer untuk tujuan tersebut, dengan rata-rata 403 mil diperpanjang per orang.

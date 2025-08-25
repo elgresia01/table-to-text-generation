@@ -1,0 +1,1 @@
+Statistik ini menunjukkan risiko keamanan endpoint terbesar organisasi menurut survei profesional keamanan TI di Amerika Serikat pada tahun 2016. Selama periode survei, perangkat seluler merupakan ancaman terbesar terhadap keamanan endpoint menurut 86 persen responden.

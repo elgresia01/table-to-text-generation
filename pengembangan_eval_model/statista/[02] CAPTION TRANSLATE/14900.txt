@@ -1,0 +1,1 @@
+Statistik ini menggambarkan hasil tes dari 800 pencarian pencarian pada Siri pada iOS 6. Tes menemukan bahwa 48 persen hasil didasarkan pada Google. Sisanya berasal dari Yelp, Wolfram Alpha, dan Yahoo. Tes pada iOS 5 menemukan bahwa 60 persen hasil didasarkan pada Google.

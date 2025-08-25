@@ -1,0 +1,1 @@
+Statistik ini mencantumkan jenis izin yang paling sering diminta oleh aplikasi dari Google Play Store pada September 2014. Selama periode survei, ditemukan bahwa 83 persen aplikasi di Google Play store meminta akses jaringan penuh.

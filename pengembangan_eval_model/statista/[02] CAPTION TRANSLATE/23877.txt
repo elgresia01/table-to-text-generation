@@ -1,0 +1,1 @@
+Statistik ini menunjukkan jumlah mobil Toyota Corolla yang terdaftar di Inggris antara tahun 2000 dan 2018. Angka-angka ini mewakili total kumulatif berjalan. Toyota Corolla adalah salah satu model mobil paling populer di Inggris pada tahun 2018. Jumlah mobil terdaftar turun dari 212,5 ribu pada tahun 2000 menjadi 120,9 ribu pada tahun 2018.

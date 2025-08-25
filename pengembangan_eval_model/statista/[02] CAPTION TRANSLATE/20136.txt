@@ -1,0 +1,1 @@
+Statistik ini menunjukkan ukuran 50 rumah sakit terbaik di Amerika Serikat pada tahun 2011, disortir berdasarkan jumlah tempat tidur per rumah sakit. Pada tahun 2011, 9 dari 50 rumah sakit besar AS memiliki antara 100 dan 249 tempat tidur pasien.
