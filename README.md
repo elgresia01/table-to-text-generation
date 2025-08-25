@@ -8,6 +8,7 @@ Dibangun sebagai artifact skripsi oleh:
 <strong>Judul Skripsi:</strong> Table-to-Text Generation untuk Otomatisasi Tabel Dinamis BPS<br>
 <strong>Dosen Pembimbing:</strong> Dr. Eng. Lya Hulliyyatus Suadaa, S.S.T., M.T.
 </small>
+
 ---
 
 ## 🎯 **Deskripsi Artifact**
