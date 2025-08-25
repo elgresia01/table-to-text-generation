@@ -92,5 +92,3 @@ Berikut adalah struktur folder project beserta penjelasannya:
 ├── README.md                                 # Dokumentasi project
 ├── script.js                                 # Logika interaksi frontend
 └── styles.css                                # Styling tampilan web (desain responsif)
-
----
