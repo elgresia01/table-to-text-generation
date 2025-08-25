@@ -1,16 +1,15 @@
 # 📊 Table-to-Text Generation
-
-**Aplikasi Web untuk Menghasilkan Deskripsi Otomatis dari Tabel (CSV/XLSX)**  
-Dikembangkan sebagai artefak skripsi oleh **Elgresia Egita Br Perangin-angin** (222112010)  
-Program Studi: **Komputasi Statistik**, Politeknik Statistika STIS
-
+  
+Dibangun sebagai artifact skripsi oleh:
+**NIM              : 222112010**
+**Nama             : Elgresia Egita Br Perangin-angin**
+**Judul Skripsi    : Table-to-Text Generation untuk Otomatisasi Tabel Dinamis BPS**
+**Dosen Pembimbing : Dr. Eng. Lya Hulliyyatus Suadaa, S.S.T., M.T.**
 ---
 
-## 🎯 **Deskripsi Proyek**
+## 🎯 **Deskripsi Artifact**
 
-Aplikasi ini dirancang untuk **menghasilkan deskripsi otomatis dari data tabel** dalam format CSV atau XLSX. Proyek ini bertujuan untuk meningkatkan efisiensi penyajian data statistik, khususnya untuk instansi seperti **Badan Pusat Statistik (BPS)**.
-
-Dengan memanfaatkan tiga model NLG, aplikasi ini mampu mengubah tabel menjadi paragraf deskriptif yang informatif dan mudah dipahami oleh pembaca non-teknis.
+Aplikasi **Table-to-Text Generation** adalah aplikasi berbasis web yang dirancang untuk **menghasilkan deskripsi otomatis dari tabel** (CSV/XLSX) melalui integrasi tiga model yang dikembangkan, yaitu idT5-BPS, TableGPT2, dan GPT-4.1. Aplikasi ini dibangun dengan frontend HTML, CSS, dan JavaScript, dengan dukungan library seperti PapaParse untuk parsing CSV, XLSX.js untuk file Excel, serta Bootstrap Icons untuk elemen visual. Antarmuka responsif mendukung fitur unggah file, pengisian judul tabel (opsional), pemilihan model deskripsi, preview tabel, dan tampilan hasil generate model. Fitur tambahan meliputi validasi file, indikator loading, scroll otomatis ke hasil, serta fallback deskripsi jika API tidak aktif. Pada sisi backend, aplikasi ini menggunakan FastAPI dengan Uvicorn sebagai ASGI server untuk performa tinggi. Inferensi model dijalankan menggunakan library Transformers dan PEFT, serta terintegrasi dengan OpenAI API untuk memanfaatkan GPT-4.1. Proses deployment memanfaatkan Nginx sebagai reverse proxy dengan dukungan HTTPS dan load balancing, serta systemd agar layanan dapat berjalan otomatis sebagai service. Dengan integrasi teknologi ini, aplikasi Table-to-Text Generation menjadi solusi inovatif untuk menghasilkan deskripsi otomatis dari tabel dinamis BPS, sehingga dapat meningkatkan pemahaman serta efisiensi dalam penyajian data di BPS.
 
 ---
 
@@ -21,34 +20,7 @@ Dengan memanfaatkan tiga model NLG, aplikasi ini mampu mengubah tabel menjadi pa
 
 ---
 
-## 🛠️ **Teknologi yang Digunakan**
+## 🌐 **Struktur Folder Project**
 
-| Komponen | Teknologi |
-|--------|----------|
-| **Frontend** | HTML, CSS, JavaScript (Vanilla) |
-| **Styling** | Bootstrap Icons, Responsive Design |
-| **Parsing File** | PapaParse (CSV), SheetJS (XLSX) |
-| **Backend** | FastAPI (Python) |
-| **Server** | Uvicorn |
-| **Model AI** | PyTorch, Transformers, PEFT |
-| **Cloud AI** | OpenAI API (GPT-4.1) |
-| **Reverse Proxy** | Nginx |
-| **Service Manager** | systemd |
-
----
-
-## 🌐 **Fitur Utama**
-
-- ✅ Upload file CSV/XLSX (drag & drop)
-- ✅ Preview tabel langsung di browser
-- ✅ Pemilihan model AI:
-  - `idT5-BPS`: Model lokal hasil fine-tuning (cepat, ringan)
-  - `TableGPT2`: Model lokal 7B parameter
-  - `GPT-4.1`: Model cloud OpenAI (kualitas tinggi)
-- ✅ Input judul tabel (opsional)
-- ✅ Hasil deskripsi otomatis
-- ✅ Salin ke clipboard & download sebagai `.txt`
-- ✅ App responsif
-- ✅ Validasi: format, ukuran (max 10MB), jumlah file (1)
 
 ---

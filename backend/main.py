@@ -90,17 +90,65 @@ async def generate_description(
         final_title = ""
         input_for_model = ""
 
+        # if model == "idT5":
+        #     # Gunakan XML-like jika tersedia
+        #     if xml_input:
+        #         contents = await xml_input.read()
+        #         decoded_xml = contents.decode("utf-8").strip()
+        #         if decoded_xml.startswith("<title>") and "<table>" in decoded_xml:
+        #             input_for_model = decoded_xml
+        #         else:
+        #             input_for_model = f"<title>{title or extract_title_from_df(df)}</title><table>{' | '.join([f'{col}: {val}' for _, row in df.iterrows() for col, val in row.items()])}</table>"
+        #     else:
+        #         input_for_model = f"<title>{title or extract_title_from_df(df)}</title><table>{' | '.join([f'{col}: {val}' for _, row in df.iterrows() for col, val in row.items()])}</table>"
+        # else:
+        #     # Hanya gunakan title dari form untuk model lain
+        #     # final_title = title
+        #     # input_table_str = ""
+        #     # for _, row in df.iterrows():
+        #     #     for col in df.columns:
+        #     #         cell_value = str(row[col]).strip()
+        #     #         input_table_str += f"{col}: {cell_value} | "
+        #     # input_table_str = input_table_str.rstrip(" | ")
+        #     # input_for_model = f"<title>{final_title}</title><table>{input_table_str}</table>"
+        #     input_for_model =""
+
         if model == "idT5":
-            # Gunakan XML-like jika tersedia
             if xml_input:
                 contents = await xml_input.read()
                 decoded_xml = contents.decode("utf-8").strip()
                 if decoded_xml.startswith("<title>") and "<table>" in decoded_xml:
                     input_for_model = decoded_xml
                 else:
-                    input_for_model = f"<title>{title or extract_title_from_df(df)}</title><table>{' | '.join([f'{col}: {val}' for _, row in df.iterrows() for col, val in row.items()])}</table>"
+                    # fallback: buat format XML seperti di script.js
+                    title = title or extract_title_from_df(df)
+                    xml_str = f"<title>{title}</title><table><col_headers>"
+                    for col in df.columns:
+                        xml_str += f"<col_header>{col.strip()}</col_header>"
+                    xml_str += "</col_headers>"
+                    for _, row in df.iterrows():
+                        xml_str += "<row>"
+                        for col in df.columns:
+                            cell_value = str(row[col]).strip()
+                            xml_str += f"<cell>{cell_value}</cell>"
+                        xml_str += "</row>"
+                    xml_str += "</table>"
+                    input_for_model = xml_str
             else:
-                input_for_model = f"<title>{title or extract_title_from_df(df)}</title><table>{' | '.join([f'{col}: {val}' for _, row in df.iterrows() for col, val in row.items()])}</table>"
+                # Tidak ada xml_input → buat dari awal
+                title = title or extract_title_from_df(df)
+                xml_str = f"<title>{title}</title><table><col_headers>"
+                for col in df.columns:
+                    xml_str += f"<col_header>{col.strip()}</col_header>"
+                xml_str += "</col_headers>"
+                for _, row in df.iterrows():
+                    xml_str += "<row>"
+                    for col in df.columns:
+                        cell_value = str(row[col]).strip()
+                        xml_str += f"<cell>{cell_value}</cell>"
+                    xml_str += "</row>"
+                xml_str += "</table>"
+                input_for_model = xml_str
         else:
             # Hanya gunakan title dari form untuk model lain
             # final_title = title
