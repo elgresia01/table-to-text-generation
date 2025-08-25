@@ -1,11 +1,13 @@
 # 📊 Table-to-Text Generation
 
-Dibangun sebagai artefak skripsi oleh:
+Dibangun sebagai artifact skripsi oleh:
 
-**NIM:** 222112010  
-**Nama:** Elgresia Egita Br Perangin-angin  
-**Judul Skripsi:** Table-to-Text Generation untuk Otomatisasi Tabel Dinamis BPS  
-**Dosen Pembimbing:** Dr. Eng. Lya Hulliyyatus Suadaa, S.S.T., M.T.
+<small>
+<strong>NIM:</strong> 222112010<br>
+<strong>Nama:</strong> Elgresia Egita Br Perangin-angin<br>
+<strong>Judul Skripsi:</strong> Table-to-Text Generation untuk Otomatisasi Tabel Dinamis BPS<br>
+<strong>Dosen Pembimbing:</strong> Dr. Eng. Lya Hulliyyatus Suadaa, S.S.T., M.T.
+</small>
 ---
 
 ## 🎯 **Deskripsi Artifact**
