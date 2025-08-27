@@ -3,15 +3,15 @@
 Dibangun sebagai artifact skripsi oleh:
 
 <small>
-<strong>NIM:</strong> 222112010<br>
-<strong>Nama:</strong> Elgresia Egita Br Perangin-angin<br>
-<strong>Judul Skripsi:</strong> Table-to-Text Generation untuk Otomatisasi Tabel Dinamis BPS<br>
-<strong>Dosen Pembimbing:</strong> Dr. Eng. Lya Hulliyyatus Suadaa, S.S.T., M.T.
+<strong>NIM                 :</strong> 222112010<br>
+<strong>Nama                :</strong> Elgresia Egita Br Perangin-angin<br>
+<strong>Judul Skripsi       :</strong> Table-to-Text Generation untuk Otomatisasi Tabel Dinamis BPS<br>
+<strong>Dosen Pembimbing    :</strong> Dr. Eng. Lya Hulliyyatus Suadaa, S.S.T., M.T.
 </small>
 
 ---
 
-## 🎯 **Deskripsi Artifact**
+## 🎯 **Deskripsi**
 
 Aplikasi **Table-to-Text Generation** adalah aplikasi berbasis web yang dirancang untuk **menghasilkan deskripsi otomatis dari tabel** (CSV/XLSX) melalui integrasi tiga model yang dikembangkan, yaitu idT5-BPS, TableGPT2, dan GPT-4.1. Aplikasi ini dibangun dengan frontend HTML, CSS, dan JavaScript, dengan dukungan library seperti PapaParse untuk parsing CSV, XLSX.js untuk file Excel, serta Bootstrap Icons untuk elemen visual. Antarmuka responsif mendukung fitur unggah file, pengisian judul tabel (opsional), pemilihan model deskripsi, preview tabel, dan tampilan hasil generate model. Fitur tambahan meliputi validasi file, indikator loading, scroll otomatis ke hasil, serta fallback deskripsi jika API tidak aktif. Pada sisi backend, aplikasi ini menggunakan FastAPI dengan Uvicorn sebagai ASGI server untuk performa tinggi. Inferensi model dijalankan menggunakan library Transformers dan PEFT, serta terintegrasi dengan OpenAI API untuk memanfaatkan GPT-4.1. Proses deployment memanfaatkan Nginx sebagai reverse proxy dengan dukungan HTTPS dan load balancing, serta systemd agar layanan dapat berjalan otomatis sebagai service. Dengan integrasi teknologi ini, aplikasi Table-to-Text Generation menjadi solusi inovatif untuk menghasilkan deskripsi otomatis dari tabel dinamis BPS, sehingga dapat meningkatkan pemahaman serta efisiensi dalam penyajian data di BPS.
 
@@ -51,8 +51,8 @@ Berikut adalah struktur folder project beserta penjelasannya:
 │   ├── automatic_evaluation_parafrasa.csv    # Hasil evaluasi otomatis kualitas parafrase
 │   ├── Generate_Deskripsi_Template_Based.ipynb      # Pembuatan deskripsi berbasis template
 │   ├── human_evaluation_dataset.xlsx         # Sampel dataset hasil augmentasi dan hasil evaluasinya oleh evaluator
-│   ├── Paraphrase_Deskripsi_[FIX].ipynb      # augmentasi data dengan paraphrasing model GPT 4o mini
-│   ├── preprocess_dataset.ipynb              # Pembersihan dan strukturisasi data
+│   ├── Paraphrase_Deskripsi_[FIX].ipynb      # augmentasi data dengan paraphrasing model GPT-4o mini
+│   ├── preprocess_dataset.ipynb              # Pembersihan dan rekayasa fitur
 │   ├── Preprocessing_Data_Test_Scenario_Case.ipynb  # Preprocessing data scenario testing
 │   ├── Ringkasan_Statistik_Dataset.ipynb     # Analisis statistik dataset
 │   ├── translate_statista.ipynb              # Translasi dataset Statista
@@ -84,7 +84,7 @@ Berikut adalah struktur folder project beserta penjelasannya:
 │   │   ├── testing_references_merged.txt     # Referensi ground truth untuk evaluasi (gabungan)
 │   │   ├── testing_references_statista.txt   # Referensi ground truth untuk evaluasi (statista)
 │   │   └── testing_references.txt            # Referensi ground truth untuk evaluasi (bps)
-│   ├── statista/                             # Dataset Statista dan progres translasinya
+│   ├── statista/                             # Dataset Statista dan translasinya
 │   ├── gpt4_1.ipynb                          # Generate model GPT-4.1 dan evaluasinya
 │   ├── tablegpt2.ipynb                       # Generate model TableGPT2 dan evaluasinya
 ├── Dokumentasi Panduan Penggunaan Artefak.pdf      # Panduan penggunaan
